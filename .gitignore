@@ -31,3 +31,10 @@ cloudflare_worker/wrangler.toml
 .tmp-omo
 .tmp-omo-run
 
+
+# Extra safety
+.env.*
+!.env.example
+*.db
+*.sqlite3
+*.log
