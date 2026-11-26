@@ -1,0 +1,17 @@
+# Minimal pinned set that the code and the tests actually import.
+# requirements.txt is the full environment used by the Docker image.
+aiogram==3.22.0
+aiosqlite==0.21.0
+alembic==1.17.2
+APScheduler==3.11.0
+asyncpg==0.31.0
+greenlet==3.2.4
+pydantic==2.11.10
+pydantic-settings==2.6.1
+python-dotenv==1.0.1
+pytz==2025.2
+redis==7.1.0
+requests==2.31.0
+SQLAlchemy==2.0.44
+tzdata==2025.2
+pytest
